@@ -1,0 +1,10 @@
+{
+  "answer":
+  "Verify VPN connectivity, ensure MFA is registered and check membership of SALESFORCE-USERS security group.",
+  "sources":
+  [
+    "Salesforce Access Guide",
+    "VPN Guide",
+    "MFA Troubleshooting"
+  ]
+}
